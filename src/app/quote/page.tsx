@@ -90,6 +90,7 @@ export default function QuotePage() {
                       endpoint={WEBHOOK_URL}
                       format="json"
                       netlifyFallback="/__forms.html"
+                      errorMessage="Something went wrong. Please call us at 844-967-5247 or try again."
                       extraFields={{ form_name: "quote", source: SITE.domain }}
                       options={{ yn: true, feinRequired: false }}
                       tradeTypeOptions={SPRAY_TYPES}
